@@ -1,0 +1,37 @@
+<svg width="800" height="300" viewBox="0 0 800 300" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">ReliPay Logo</title>
+  <desc id="desc">ReliPay logo with a moderately wide shield containing a payment checkmark.</desc>
+
+  <defs>
+    <!-- Gradient -->
+    <linearGradient id="reliGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FF4D9A"/>   <!-- Pink -->
+      <stop offset="50%" stop-color="#1A73E8"/>  <!-- Blue -->
+      <stop offset="100%" stop-color="#7B61FF"/> <!-- Violet -->
+    </linearGradient>
+  </defs>
+
+  <!-- ICON: Moderately Wide Shield -->
+  <g transform="translate(60,20)">
+    <!-- Shield outline (balanced width) -->
+    <path d="M100 0 
+             L190 40 
+             V120 
+             C190 165, 140 210, 100 230 
+             C60 210, 10 165, 10 120 
+             V40 Z"
+          fill="none" stroke="url(#reliGradient)" stroke-width="12" stroke-linejoin="round"/>
+
+    <!-- Checkmark inside shield -->
+    <path d="M55 120 L95 155 L150 90"
+          fill="none" stroke="url(#reliGradient)" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <!-- WORDMARK -->
+  <text x="300" y="170"
+        font-family="Arial Black, Segoe UI, Helvetica, sans-serif"
+        font-size="90"
+        font-weight="900"
+        fill="url(#reliGradient)"
+        letter-spacing="2">RELIPAY</text>
+</svg>
